@@ -11,6 +11,7 @@ public class TaskManager {
         System.out.println("Список текущих задач:");
         for (String task : tasks) {
             System.out.println("- " + task);
+        System.out.println(''Вторая версия кода Java'');
         }
     }
 }
