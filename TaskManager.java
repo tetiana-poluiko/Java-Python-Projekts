@@ -15,3 +15,30 @@ public class TaskManager {
         }
     }
 }
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class TaskManager {
+    public static void main(String[] args) {
+        List<String> tasks = new ArrayList<>();
+        tasks.add("Изучить Git");
+        tasks.add("Написать код");
+        tasks.add("Сделать коммит");
+
+        // Вызываем наш метод фильтрации
+        printFilteredTasks(tasks, "Git");
+    }
+
+    /**
+     * Метод ищет задачи, содержащие ключевое слово
+     */
+    public static void printFilteredTasks(List<String> tasks, String keyword) {
+        System.out.println("--- Поиск задач по слову: " + keyword + " ---");
+        for (String task : tasks) {
+            if (task.contains(keyword)) {
+                System.out.println("Найдено: " + task);
+            }
+        }
+    }
+}
