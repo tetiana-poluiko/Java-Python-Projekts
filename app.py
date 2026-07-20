@@ -35,3 +35,14 @@ def analyze_text(text):
         "characters": characters,
         "sentences": max(1, sentences)
     }
+
+employee = "Анна"
+salary = 4000.0
+bonus = 600.0
+total = salary + bonus
+
+print("Отчет по зарплате")
+print(f"Сотрудник: {employee}")
+print(f"Оклад: {salary}")
+print(f"Премия: {bonus}")
+print(f"Итого к выплате: {total}")

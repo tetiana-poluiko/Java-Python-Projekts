@@ -48,3 +48,18 @@ public static boolean isPalindrome(String text) {
     String reversed = new StringBuilder(clean).reverse().toString();
     return clean.equals(reversed);
 }
+
+public class SalaryReport {
+    public static void main(String[] args) {
+        String employee = "Анна";
+        double salary = 4000.0;
+        double bonus = 600.0;
+        double total = salary + bonus;
+
+        System.out.println("Отчет по зарплате");
+        System.out.println("Сотрудник: " + employee);
+        System.out.println("Оклад: " + salary);
+        System.out.println("Премия: " + bonus);
+        System.out.println("Итого к выплате: " + total);
+    }
+}
