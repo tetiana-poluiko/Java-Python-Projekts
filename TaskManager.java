@@ -42,3 +42,9 @@ public class TaskManager {
         }
     }
 }
+
+public static boolean isPalindrome(String text) {
+    String clean = text.replaceAll("[^a-zA-Zа-яА-Я0-9]", "").toLowerCase();
+    String reversed = new StringBuilder(clean).reverse().toString();
+    return clean.equals(reversed);
+}

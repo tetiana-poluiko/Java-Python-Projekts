@@ -25,3 +25,13 @@ tracker = BudgetTracker()
 tracker.add_expense("Продукты", 1500)
 tracker.add_expense("Транспорт", 300)
 print(f"Итого потрачено: {tracker.get_total_expenses()} руб.")
+
+def analyze_text(text):
+    words = text.split()
+    characters = len(text)
+    sentences = text.count('.') + text.count('!') + text.count('?')
+    return {
+        "words": len(words),
+        "characters": characters,
+        "sentences": max(1, sentences)
+    }
